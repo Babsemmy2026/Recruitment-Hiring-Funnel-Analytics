@@ -6,7 +6,7 @@ SQL and Power BI analysis of a 10,000-candidate recruitment funnel, identifying 
 
 Recruitment teams need to understand where candidates are lost, which sourcing channels produce the strongest candidates, how long hiring takes, and where recruitment costs are highest.
 
-This project analyzes a recruitment dataset of **10,000 candidates** to evaluate the hiring funnel, recruitment sources, departmental hiring efficiency, recruiter performance, hiring costs, and time-to-hire.
+Analysed a recruitment dataset containing **10,000** applicant records across five hiring stages: Applications, Screening, Interview, Offer, and Hired, using Power BI to evaluate recruitment efficiency and identify candidate drop-off points.
 
 ---
 # Business Problem
@@ -141,7 +141,7 @@ The recruitment funnel shows significant candidate drop-off at multiple stages.
 
 # Power BI Dashboard
 ## Page 1 — Recruitment & Hiring Funnel Overview
-The first page provides an overall recruitment performance view.
+**Recruitment Performance Overview**: Monitored recruitment funnel progression, conversion rates, candidate drop-offs, recruitment source performance, monthly hiring trends, time-to-hire by department, and recruiter conversion rates.
 
 ### KPIs
 
@@ -171,7 +171,7 @@ The first page provides an overall recruitment performance view.
 ------
 
 ## Page 2 — Recruitment Insights & Recommendations
-The second page focuses on business interpretation and decision support.
+**Recruitment Efficiency & Cost Analysis**: Examined candidate volumes across hiring stages, departmental hiring costs, recruiter performance, stage conversion rates, and areas requiring process improvement.
 
 ### Key Visuals
 
@@ -183,6 +183,7 @@ The second page focuses on business interpretation and decision support.
 
 <img width="590" height="334" alt="image" src="https://github.com/user-attachments/assets/f0b9b0a2-6ab0-4fef-b989-bc2843dbd173" />
 
+The analysis highlighted opportunities to improve initial candidate screening, reduce recruitment bottlenecks, and strengthen hiring efficiency.
 ---
 # Business Recommendations
 
